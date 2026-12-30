@@ -5,7 +5,7 @@ import { pages } from './src/pages.mjs';
 // Where the site lives now. While this isn't the lodge's own address, search engines are told to skip it.
 // At launch, change `site` to `home` and rebuild.
 const home = 'https://www.croatianlodge.com/';
-const site = 'https://lukapranjeta101.github.io/American-Croatian-Lodge/';
+const site = 'https://lukapranjeta101.github.io/croatian-lodge/';
 
 const nav = [['index.html', 'Home'], ['weddings.html', 'Weddings'], ['events.html', 'Parties and events'], ['index.html#rooms', 'The halls'], ['heritage.html', 'Our heritage'], ['contact.html', 'Contact']];
 const checks = [...Array(25)].map((_, i) => i % 2 ? '' : `<path d="M${i % 5} ${i / 5 | 0}h1v1h-1z"/>`).join('');
